@@ -1,4 +1,5 @@
 FROM php:8.2-apache
+ENV PORT=80
 
 RUN a2enmod rewrite
 
